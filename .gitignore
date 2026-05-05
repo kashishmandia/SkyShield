@@ -1,0 +1,6 @@
+*.h5
+*.csv
+__pycache__/
+data/
+models/
+*.npy
